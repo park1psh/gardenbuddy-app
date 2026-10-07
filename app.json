@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "GardenBuddy",
+    "slug": "garden-buddy",
+    "scheme": "gardenbuddy",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router",
+      ["expo-image-picker", { "photosPermission": "가든 버디 성장 일기에 사진을 추가하려면 사진 보관함 접근이 필요합니다." }],
+      ["expo-location", { "locationWhenInUsePermission": "현재 위치의 날씨 예보를 보여드리기 위해 위치 접근이 필요합니다." }]
+    ],
+    "experiments": { "typedRoutes": true },
+    "android": { "package": "com.gardenbuddy.app" },
+    "ios": { "bundleIdentifier": "com.gardenbuddy.app" }
+  }
+}
